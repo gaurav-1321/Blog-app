@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="/style.css">
+<title>Update Blog</title>
+</head>
+
+<body>
+<%- include("partials/navbar") %>
+<div class="container">
+
+<h1>Update Blog</h1>
+
+<form action="/edit/<%= post.id %>" method="POST">
+
+<label>Username</label>
+<input type="text" name="username" value="<%= post.username %>" required>
+
+<label>Title</label>
+<input type="text" name="title" value="<%= post.title %>" required>
+
+<label>Content</label>
+<textarea name="content" required><%= post.content %></textarea>
+
+<label>Date</label>
+<input type="date" name="date" value="<%= post.date %>" required>
+
+<br><br>
+
+<button type="submit" class="edit">Update Blog</button>
+
+</form>
+
+<br>
+
+<a href="/">Cancel</a>
+
+</div>
+
+</body>
+</html>

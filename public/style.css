@@ -1,0 +1,334 @@
+/* Reset */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+/* Body */
+
+body{
+font-family:"Segoe UI", Arial, sans-serif;
+
+background:
+linear-gradient(rgba(255,255,255,0.65), rgba(255,255,255,0.65)),
+url("/images/blog-bg.jpg");
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+background-attachment:fixed;
+
+min-height:100vh;
+
+}
+
+/* Navbar */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#333;
+padding:15px 60px;
+box-shadow:0 3px 12px rgba(0,0,0,0.2);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+/* Logo */
+
+.logo a{
+display:flex;
+align-items:center;
+gap:10px;
+color:white;
+font-size:22px;
+font-weight:bold;
+text-decoration:none;
+}
+
+.logo img{
+width:40px;
+height:40px;
+object-fit:contain;
+}
+
+/* Navbar Links */
+
+.nav-links{
+display:flex;
+gap:25px;
+align-items:center;
+}
+
+.nav-item{
+color:white;
+text-decoration:none;
+font-size:16px;
+font-weight:500;
+transition:0.3s;
+}
+
+.nav-item:hover{
+color:#20c997;
+}
+
+/* Create Blog Button */
+
+.create-nav-btn{
+background:#28a745;
+color:white;
+padding:8px 16px;
+border-radius:6px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+.create-nav-btn:hover{
+background:#218838;
+transform:translateY(-2px);
+box-shadow:0 5px 12px rgba(0,0,0,0.2);
+}
+
+/* Container */
+.container{
+width:85%;
+max-width:850px;
+margin:40px auto;
+padding:40px;
+
+background:rgba(255,255,255,0.35);
+backdrop-filter:blur(8px);
+
+border-radius:12px;
+border:1px solid rgba(255,255,255,0.3);
+
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* Heading */
+
+h1{
+text-align:center;
+margin-bottom:35px;
+font-size:36px;
+color:#222;
+}
+
+/* Blog Grid */
+
+.blog-grid{
+display:grid;
+grid-template-columns:1fr;
+gap:25px;
+}
+
+/* Blog Card */
+.blog-card{
+background:rgba(255,255,255,0.30);
+
+padding:25px;
+
+border-radius:12px;
+
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+
+backdrop-filter:blur(10px);
+
+border-left:5px solid #20c997;
+
+transition:0.3s;
+}
+
+.blog-card:hover{
+transform:translateY(-6px);
+box-shadow:0 15px 35px rgba(0,0,0,0.25);
+background:rgba(255,255,255,0.55);
+}
+
+/* Blog Text */
+
+.blog-card h2{
+font-size:24px;
+margin-bottom:10px;
+color:#222;
+font-weight: 800;
+}
+
+.author{
+font-size:14px;
+color:#555;
+margin-bottom:10px;
+font-weight:600;
+}
+
+.content{
+font-size:15px;
+line-height:1.7;
+color:#222;
+margin-bottom:12px;
+font-weight:600;
+}
+
+.date{
+font-size:13px;
+color:#777;
+margin-bottom:15px;
+font-weight:700;
+}
+
+/* Buttons */
+
+.buttons{
+display:flex;
+gap:10px;
+margin-top:10px;
+}
+
+/* Edit Button */
+
+.edit{
+  background:#0066ff;
+color:#fff;
+font-weight:600;
+padding:7px 14px;
+border-radius:6px;
+text-decoration:none;
+font-size:14px;
+transition:0.2s;
+}
+
+.edit:hover{
+background:#0056b3;
+}
+
+/* Delete Button */
+
+.delete{
+
+border:none;
+padding:7px 14px;
+border-radius:6px;
+cursor:pointer;
+font-size:14px;
+background:#e63946;
+color:#fff;
+font-weight:600;
+}
+
+.delete:hover{
+background:#a71d2a;
+}
+
+/* Forms */
+
+form{
+display:flex;
+flex-direction:column;
+}
+
+label{
+margin-top:12px;
+font-weight:bold;
+color:#111;
+font-weight:600;
+}
+
+input, textarea{
+padding:10px;
+margin-top:6px;
+margin-bottom:15px;
+border-radius:6px;
+border:1px solid #ccc;
+font-size:14px;
+
+background:rgba(255,255,255,0.55);
+}
+
+input:focus, textarea:focus{
+outline:none;
+border-color:#007bff;
+box-shadow:0 0 6px rgba(0,123,255,0.3);
+}
+
+textarea{
+height:120px;
+resize:none;
+}
+
+/* Submit Button */
+
+button{
+background:#222;
+color:#fff;
+padding:12px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+font-size:15px;
+font-weight:600;
+transition:0.3s;
+}
+
+button:hover{
+background:#000;
+}
+
+/* Warning */
+
+.warning{
+color:#d9534f;
+font-weight:bold;
+margin:20px 0;
+font-size:18px;
+}
+
+/* Cancel */
+
+.cancel{
+display:block;
+text-align:center;
+margin-top:15px;
+text-decoration:none;
+color:#555;
+}
+
+.cancel:hover{
+color:black;
+}
+
+/* Top Heading */
+
+.top-head{
+color:#8ba8c6;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.blog-grid{
+grid-template-columns:1fr;
+}
+
+}
+
+@media(max-width:768px){
+
+.navbar{
+padding:15px 20px;
+}
+
+.nav-links{
+gap:15px;
+}
+
+.container{
+padding:25px;
+}
+
+}
